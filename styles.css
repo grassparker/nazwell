@@ -1,120 +1,104 @@
-/** Main body and titles and text **/
+/* Retro theme: 1990s desktop / early web */
+:root {
+    --desktop: #008080;
+    --window: #c0c0c0;
+    --title: #000080;
+    --light: #ffffff;
+    --dark: #808080;
+    --darker: #000000;
+}
+
+* { box-sizing: border-box; }
+
 body {
-    background-color: rgb(0, 0, 0);
-    color: #ffffff;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    background: var(--desktop);
+    color: #000;
+    font-family: "MS Sans Serif", Tahoma, Verdana, Geneva, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
 }
 
-h1 {
-    font-size: 50px;
+.page {
+    max-width: 900px;
+    margin: 30px auto;
+    background: var(--window);
+    border: 2px solid;
+    border-color: var(--light) var(--darker) var(--darker) var(--light);
+    box-shadow: inset -1px -1px var(--dark), inset 1px 1px #dfdfdf;
+    padding: 3px;
 }
 
-h2 {
-    padding: 10px;
-}
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
 
-p {
-    padding: 10px;
-    font-size: 18px;
-}
-
-a:link {
-    color: #ffffff;
+/* Title bar and menu */
+.site-header { margin-bottom: 16px; }
+.site-title {
+    display: block;
+    background: linear-gradient(90deg, var(--title), #1084d0);
+    color: var(--light);
     font-weight: bold;
+    padding: 4px 8px;
     text-decoration: none;
-
 }
 
-a:visited {
-    color: #ffffff;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-a:hover {
-    color: #d84242;
-    font-weight: bold;
-}
-
-
-/** Others elements **/
-nav {
-    font-size: 20px;
-
-}
-
-/** IDs and classes **/
-#navigation {
-    list-style-type: none;
-    padding: 50px;
-    font-size: 25px;
-    overflow: hidden;
-    float: left;
-}
-
-#big-title {
-    text-align: center;
-    font-size: 60px;
-}
-
-#banner {
-    padding: 150px;
-}
-
-#boldness {
-    background-color: #d84242;
-    padding: 20px 30px 20px 30px;
-    text-align: justify;
-    overflow: hidden;
-}
-
-#info-section {
+.nav {
+    list-style: none;
     display: flex;
-    flex-wrap: nowrap;
-    align-items: center;
-    margin: 20px;
-    overflow: hidden;
+    gap: 6px;
+    margin: 6px 4px 0;
+    padding: 0;
+}
+.nav a {
+    display: inline-block;
+    padding: 3px 14px;
+    color: #000;
+    text-decoration: none;
+    border: 2px solid;
+    border-color: var(--light) var(--darker) var(--darker) var(--light);
+}
+.nav a:active { border-color: var(--darker) var(--light) var(--light) var(--darker); }
+
+main { padding: 0 16px; }
+
+h1 { font-family: "Times New Roman", Times, serif; font-size: 36px; margin: 8px 0 12px; }
+h2 { font-size: 18px; margin: 0 0 8px; }
+
+/* Homepage */
+.intro {
+    background: var(--light);
+    border: 2px solid;
+    border-color: var(--dark) var(--light) var(--light) var(--dark);
+    padding: 12px 16px;
+    margin-bottom: 20px;
 }
 
-.info {
-    margin: auto;
-    width: auto;
-    margin: 10px;
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.card {
+    border: 2px groove var(--light);
     padding: 10px;
-    text-align: justify;
-    overflow: hidden;
 }
 
-/** Specific elements **/
-
-/** Blog and simple pages **/
-.content {
-    max-width: 750px;
-    margin: 20px auto;
-    padding: 0 20px;
-    clear: both;
+.latest, .post, .simple-page {
+    background: var(--light);
+    border: 2px solid;
+    border-color: var(--dark) var(--light) var(--light) var(--dark);
+    padding: 12px 16px;
+    margin-bottom: 20px;
 }
+.post-list { padding-left: 20px; }
+.post-date { color: #444; margin-right: 10px; font-size: 14px; }
 
-.post-list {
-    list-style-type: none;
-    padding: 10px;
-    font-size: 18px;
-}
-
-.post-list li {
-    margin-bottom: 12px;
-}
-
-.post-date {
-    color: #aaaaaa;
-    margin-right: 12px;
-}
-
-.content li {
-    font-size: 18px;
-}
-
-.content code {
-    background-color: #222222;
-    padding: 2px 4px;
+.site-footer {
+    margin: 0 16px 8px;
+    padding: 4px 8px;
+    border: 1px solid;
+    border-color: var(--dark) var(--light) var(--light) var(--dark);
+    font-size: 13px;
 }
