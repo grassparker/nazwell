@@ -1,40 +1,30 @@
 ---
 layout: default
 ---
-<!--Main title -->
-<h1 id="big-title">Nazwell</h1>
-
-<!--Banner image-->
-<section id="banner">
-    <div></div>
-</section>
-
-<!--Banner section-->
-<section id="boldness">
-    <h1 id="introduction-title">
-        HALLO!!!
-    </h1>
+<!-- Introduction -->
+<section class="intro">
+    <h1>HALLO!!!</h1>
     <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
 </section>
 
-<!-- Gallery section-->
-<section id="info-section">
-    <div class="info">
+<!-- Three short boxes -->
+<section class="cards">
+    <div class="card">
         <h2>Placeholder 1</h2>
         <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
     </div>
-    <div class="info">
+    <div class="card">
         <h2>Placeholder 2</h2>
         <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
     </div>
-    <div class="info">
+    <div class="card">
         <h2>Placeholder 3</h2>
         <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
     </div>
 </section>
 
 <!-- Latest blog posts (filled in automatically) -->
-<section class="content">
+<section class="latest">
     <h2>Latest posts</h2>
     <ul class="post-list">
         {% for post in site.posts limit:3 %}
