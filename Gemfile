@@ -1,5 +1,6 @@
-# Only needed if you want to preview the site on your own computer.
-# GitHub Pages builds the site by itself without this.
+# Tells Cloudflare Pages (and your own computer) which Jekyll version to install.
 source "https://rubygems.org"
-gem "github-pages", group: :jekyll_plugins
+gem "jekyll", "~> 4.3"
+gem "bigdecimal"
+# Only needed for "jekyll serve" (local preview).
 gem "webrick"

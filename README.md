@@ -1,6 +1,6 @@
 # nazwell
 
-My personal homepage and blog, built with Jekyll and hosted on GitHub Pages.
+My personal homepage and blog, built with Jekyll and hosted on Cloudflare Pages.
 
 ## Write a new blog post
 
@@ -14,7 +14,7 @@ My personal homepage and blog, built with Jekyll and hosted on GitHub Pages.
    ---
    ```
 
-3. Write the post below that in Markdown, then commit and push. GitHub rebuilds the site in about a minute.
+3. Write the post below that in Markdown, then commit and push. Cloudflare rebuilds the site in about a minute.
 
 ## Where things are
 
@@ -24,3 +24,10 @@ My personal homepage and blog, built with Jekyll and hosted on GitHub Pages.
 - `_layouts/`: the shared page frame (menu, styles) used by every page
 - `styles.css`: the look of the site
 - `_config.yml`: site title and address
+
+## Cloudflare Pages build settings
+
+In the Cloudflare dashboard (Workers & Pages → nazwell → Settings → Build):
+
+- Build command: `jekyll build`
+- Build output directory: `_site`
