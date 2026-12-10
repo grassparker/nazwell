@@ -1,0 +1,13 @@
+# Site settings. GitHub Pages reads this file when it builds the site.
+title: Nazwell
+description: Personal homepage and blog
+# The site lives at grassparker.github.io/nazwell, so links need this prefix.
+baseurl: "/nazwell"
+url: "https://grassparker.github.io"
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

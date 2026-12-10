@@ -86,3 +86,35 @@ nav {
 }
 
 /** Specific elements **/
+
+/** Blog and simple pages **/
+.content {
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 0 20px;
+    clear: both;
+}
+
+.post-list {
+    list-style-type: none;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.post-list li {
+    margin-bottom: 12px;
+}
+
+.post-date {
+    color: #aaaaaa;
+    margin-right: 12px;
+}
+
+.content li {
+    font-size: 18px;
+}
+
+.content code {
+    background-color: #222222;
+    padding: 2px 4px;
+}
