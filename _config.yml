@@ -1,0 +1,14 @@
+# Site settings. Jekyll reads this file when it builds the site.
+title: Nazwell
+description: Personal homepage and blog
+# The site is hosted on Cloudflare Pages at the root of the domain,
+# so links need no extra prefix.
+baseurl: ""
+url: "https://nazwell.pages.dev"
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
