@@ -4,4 +4,7 @@ title: Contact
 permalink: /contact/
 ---
 
-Under construction. Add the ways people can reach you here.
+[Soundcloud](https://soundcloud.com/grassparkker)
+[Github](https://github.com/grassparker)
+[YouTube](https://www.youtube.com/@grassparker)
+
