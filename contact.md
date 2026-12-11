@@ -12,3 +12,6 @@ permalink: /contact/
 ## Socials
 [Xiaohongshu](https://xhslink.com/m/tOkI1mV6o5)
 [Instagram](https://www.instagram.com/grassparkker/)
+
+> **Email:** candy.feng.tech@gmail.com
+{: .callout}

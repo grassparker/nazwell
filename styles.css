@@ -14,7 +14,7 @@ body {
     margin: 0;
     background: var(--desktop);
     color: #000;
-    font-family: monospace, Tahoma, Verdana, Geneva, sans-serif;
+    font-family: monospace;
     font-size: 16px;
     line-height: 1.5;
 }
@@ -101,4 +101,17 @@ h2 { font-size: 18px; margin: 0 0 8px; }
     border: 1px solid;
     border-color: var(--dark) var(--light) var(--light) var(--dark);
     font-size: 13px;
+}
+
+/*Important unique elements*/
+#mw {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 12px;
+}
+.callout {
+  border: 2px solid #000080;
+  background: #e0e0ff;
+  padding: 8px 12px;
+  margin: 12px 0;
 }
