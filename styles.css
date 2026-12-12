@@ -10,6 +10,13 @@
 
 * { box-sizing: border-box; }
 
+@media (max-width: 600px) {
+    nav a {
+        padding: 4px;
+        font-size: 14px;
+    }
+}
+
 body {
     margin: 0;
     background: var(--desktop);
@@ -66,6 +73,7 @@ a:visited { color: #551a8b; }
 
 .nav {
     list-style: none;
+    flex-wrap: wrap;
     display: flex;
     gap: 6px;
     margin: 6px 4px 0;
