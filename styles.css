@@ -1,6 +1,6 @@
 /* Retro theme: 1990s desktop / early web */
 :root {
-    --desktop: #008080;
+    --desktop: linear-gradient(to bottom, #0b1a3a, #2e2a6e, #7a4a8a);
     --window: #c0c0c0;
     --title: #000080;
     --light: #ffffff;
@@ -13,10 +13,31 @@
 body {
     margin: 0;
     background: var(--desktop);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: #000;
     font-family: monospace;
     font-size: 16px;
     line-height: 1.5;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(3px 3px at 90px 120px, white, transparent),
+        radial-gradient(2px 2px at 160px 60px, white, transparent);
+    background-size: 200px 200px;
+    animation: snow 10s linear infinite;
+}
+@keyframes snow {
+    from { background-position: 0 0; }
+    to { background-position: 40px 200px; }
 }
 
 .page {
@@ -62,8 +83,9 @@ a:visited { color: #551a8b; }
 
 main { padding: 0 16px; }
 
-h1 { font-family: "Times New Roman", Times, serif; font-size: 36px; margin: 8px 0 12px; }
+h1 { font-family: inherit, Times, serif; font-size: 36px; margin: 8px 0 12px; }
 h2 { font-size: 18px; margin: 0 0 8px; }
+
 
 /* Homepage */
 .intro {
@@ -109,9 +131,28 @@ h2 { font-size: 18px; margin: 0 0 8px; }
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 12px;
 }
+
 .callout {
   border: 2px solid #000080;
   background: #e0e0ff;
   padding: 8px 12px;
   margin: 12px 0;
+}
+
+.win {
+  background: #c0c0c0;
+  border: 2px outset #ffffff;
+  padding: 0 12px 12px;
+  margin-bottom: 16px;
+}
+.win h3 {
+  background: #000080;
+  color: white;
+  margin: 0 -12px 12px;
+  padding: 4px 8px;
+}
+.win img {
+  width: 64px;
+  height: auto;
+  image-rendering: pixelated;
 }
