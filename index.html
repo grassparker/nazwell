@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
 <!-- Introduction -->
 <section class="intro">
     <h1>HALLO!!!</h1>
@@ -21,6 +22,15 @@ layout: default
         <h2>Other hobbies</h2>
         <p>You can read my blog, sometimes I will also showcase my 3D Blender stuff and other Minecraft builds on this website. :D </p>
     </div>
+</section>
+
+<!-- 3D model (drag to spin, scroll to zoom) -->
+<section class="win model-win">
+    <h3>3D model</h3>
+    <model-viewer src="/models/player.glb" alt="My Minecraft character, Nazwell"
+        camera-controls auto-rotate environment-image="neutral"
+        shadow-intensity="1" interaction-prompt="none"></model-viewer>
+    <p class="model-hint">Drag to spin it, scroll to zoom.</p>
 </section>
 
 <!-- Photo gallery-->
