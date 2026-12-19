@@ -177,12 +177,17 @@ h2 { font-size: 18px; margin: 0 0 8px; }
   object-fit: cover;
   border: 2px outset #ffffff;
 }
-/* 3D model viewer on the homepage */
-.model-win model-viewer {
-  width: 100%;
-  height: 360px;
-  background: var(--light);
-  border: 2px solid;
-  border-color: var(--dark) var(--light) var(--light) var(--dark);
+/* 3D character decoration next to the intro text */
+.intro::after { content: ""; display: block; clear: both; }
+.mascot {
+  float: right;
+  width: 180px;
+  height: 220px;
+  margin: -8px -8px 0 12px;
+  background: transparent;
+  cursor: grab;
 }
-.model-hint { margin: 6px 0 0; font-size: 13px; }
+.mascot:active { cursor: grabbing; }
+@media (max-width: 600px) {
+  .mascot { width: 120px; height: 160px; }
+}
